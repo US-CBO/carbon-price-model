@@ -1,0 +1,24 @@
+Total Nominal Payments From Carbon Tax, billions, Ten-Year Window: 992.22083
+Total Nominal Payments From Carbon Tax, billions, FIVE-Year Window: 403.5914
+
+Total Real Payments From Carbon Tax, billions, Ten-Year Window: 875.27606
+Cap/Trade? 0
+Initial Carbon Tax: 15
+Discount Rate: .08
+Exclude Gasoline: 0
+Real For 2026
+Policy Start Year: 2027
+Policy Announce Year: 2026
+Year Assoc Emiss First Taxed: 2027
+Carbon Fee Units (1 = mt, 2 = short tons): 1
+Taxes Rounded? (0 = no, 1 = simple, 2 = compound): 0
+Rounding Units (0 = cent, 1 = dollar): 1
+LDC Correction? (Local Distn Co's) (1 = 0% correction, 0.95 = 5.4% correx, 0.88 = 15% ): 1
+Sectoral Analysis? 1
+Use After-Tax C Prices? 1
+Weak Fugitive CH4 Incents? 0
+Fugitive CO2 and CH4 Directly Taxed? 0
+Fugitive CO2 Indirectly Taxed? 0
+Fugitive CH4 Indirectly Taxed? 0
+Fugitive Fluorinated Gases Directly Taxed? 0
+% of C Tax Rate Applied to FL gases? 1
