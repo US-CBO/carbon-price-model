@@ -410,7 +410,7 @@ replace IntlOffAvail = min(IntlForestOffsets + IntlNonForestOffsets - ///
 			  For A, B, D as above, the IFF is redundantly enforced: 
 			  if DomOffAvail > 1500 then (C<D) **AND** max[(B-C),0] = 0. */
 
-replace TotOffAvail = DomOffAvail + IntlOffAvail			  
+replace TotOffAvail = DomOffAvail + IntlOffAvail / IntlOffConv
 
 *-------------------------------------------------------------------------------
 *-------------------------------------------------------------------------------
